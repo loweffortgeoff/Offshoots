@@ -2,9 +2,16 @@
 
 ## Next
 
-**Release context (reconciled 2026-11-23):** 2.1.0 Hindsight is live (confirmed 2026-11-02). 2.2.0 is live on the App Store (confirmed by Geoff 2026-11-25); build 17 was attached (ASC read 2026-11-27); build 16 was not. It was Prepare for Submission at the 2026-11-23 read. ASC read 2026-11-23 shows builds 15, 16 and 17 Valid. Build 16 (widgets, Lock Screen and Control Center, Shortcuts/Siri/Spotlight, slim Details header, encryption declaration) came from `scripts/archive-upload.sh`. Build 17 is inferred to be the Xcode Organizer archive of `8e5cdc1` (We Also Make), which Xcode renumbered from 16 to 17 at upload; see CHANGELOG. Remaining Duo checks stay in Backlog.
+**Release context (reconciled 2026-12-03):** 2.1.0 Hindsight is live (confirmed 2026-11-02). 2.2.0 is live on the App Store (confirmed by Geoff 2026-11-25); build 17 was attached (ASC read 2026-11-27); build 16 was not. It was Prepare for Submission at the 2026-11-23 read. ASC read 2026-11-23 shows builds 15, 16 and 17 Valid. Build 16 (widgets, Lock Screen and Control Center, Shortcuts/Siri/Spotlight, slim Details header, encryption declaration) came from `scripts/archive-upload.sh`. Build 17 is inferred to be the Xcode Organizer archive of `8e5cdc1` (We Also Make), which Xcode renumbered from 16 to 17 at upload; see CHANGELOG. Remaining Duo checks stay in Backlog.
 
-- [x] **Release pass: attach the 2.2.0 build.** Build 17 has We Also Make (inferred); build 16 does not. Live on the App Store (confirmed by Geoff 2026-11-25); build 17 was attached (ASC read 2026-11-27); build 16 was not. — 2026-11-25
+- [x] **Release pass: attach the 2.2.0 build.** Build 17 has We Also Make (inferred); build 16 does not. Live on the App Store (confirmed by Geoff 2026-11-25); build 17 was attached (ASC read 2026-11-27); build 16 was not. — 2026-11-25 (live); build confirmed 2026-11-27
+- [ ] **Next release pass: fix drift in the release docs** (found by the 2026-12-02 drift check). Dev sessions do not edit these files, so the release pass does it:
+  - Release notes: record that 2.2.0 shipped with build 17, so We Also Make (Weather in Words and Tucked added) shipped in 2.2.0. The "only build 17 has it" reason for leaving it out no longer applies.
+  - Release notes: 2.0.0 is still labelled a GM target, "not a public-release record". It went live in October 2026 (this file: approved and released 2026-10-22).
+  - Release notes: say 2.1.0 was "confirmed live 2026-11-02", not "live since 2026-11-02". Geoff confirmed it live that day; the real live date is not recorded (Geoff, 2026-12-03).
+  - Listing doc: the 2026-11-25 note says the attached build was not read. The ASC read on 2026-11-27 shows build 17 attached.
+  - Listing doc: it records only the 2.0.0 screenshot set (2026-10-17). Geoff is not sure whether 2.1.0 or 2.2.0 refreshed them (2026-12-03). Check which set is live in ASC and record it.
+  - Leave the privacy line as is: release notes list revisit notes and the listing does not. Geoff accepted the difference (2026-12-03).
 - [x] **Release pass: set 2.2.0 to automatic release.** ASC read 2026-11-23 showed 2.2.0 set to Manual. Every app auto-releases (Geoff, 2026-11-15). Likely cause, not checked: ASC copied the release type from 2.1.0, which is also Manual. Geoff set it; ASC read shows `AFTER_APPROVAL`. — 2026-11-23
 
 - [x] **Widgets: overnight midnight rollover check on iPhone 17.** Confirm the due count updates at midnight without opening the app. Checked and signed off by Geoff before the 2.2.0 release; the exact date was not recorded at the time (recorded 2026-11-27). — 2026-11-27
