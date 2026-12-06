@@ -1,6 +1,16 @@
+# Release Notes — v2.2.1
+
+**Status:** Release pass 2026-12-05: build 18 uploaded to App Store Connect and processed (Valid). A maintenance update; users see no change.
+
+## IMPROVED
+
+- The Control Center "Log a Decision" button is ready for upcoming iOS changes.
+
+---
+
 # Release Notes — v2.2.0
 
-**Status:** 2.2.0 is live on the App Store (confirmed by Geoff 2026-11-25). Builds 16 and 17 were uploaded on 2026-11-22, both Valid; build 17 was attached (ASC read 2026-11-27); build 16 was not. We Also Make (Weather in Words and Tucked) is in build 17 only (inferred).
+**Status:** 2.2.0 is live on the App Store (confirmed by Geoff 2026-11-25). Builds 16 and 17 were uploaded on 2026-11-22, both Valid. 2.2.0 shipped with build 17 (attached, ASC read 2026-11-27); build 16 was not attached. Build 17 is inferred to contain We Also Make, so it shipped in 2.2.0.
 
 ## NEW
 
@@ -13,12 +23,13 @@
 ## IMPROVED
 
 - The decision Details header is slimmer, so more of the decision fits on screen.
+- Settings > We Also Make lists all our other apps, now including Weather in Words and Tucked.
 
 ---
 
 # Release Notes — v2.1.0
 
-**Status:** 2.1.0 (build 14) is live on the App Store since 2026-11-02. Superseded by 2.2.0 (live 2026-11-25).
+**Status:** 2.1.0 (build 14) was confirmed live on the App Store by Geoff on 2026-11-02; the actual live date is not recorded. Superseded by 2.2.0 (live 2026-11-25).
 
 ## NEW
 
@@ -37,7 +48,7 @@
 
 # Release Notes — v2.0.0
 
-**RC:** build 10, accepted on Geoff's phone. **GM target:** around October 24, 2026, tentatively aligned with the Duo release. This is release preparation, not a public-release record.
+**Status:** build 10. Approved and released on 2026-10-22 (ASC lists a scheduled release for 2026-10-23 03:00 PT). Superseded by 2.1.0.
 
 Theme: Offshoots keeps going after you decide. Revisit decisions as they change, compare your predictions with the results, and use the app across the iPhone Duo's folded and open layouts.
 

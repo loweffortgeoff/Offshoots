@@ -4,11 +4,13 @@ Release scope and development history. A prepared RC entry below does not establ
 
 ## In Progress
 
-### 2.2.1 — maintenance (proposed version)
-
-- **Control Center "Log a Decision" declares its iOS 26 run mode** (branch `fix/log-intent-supported-modes`). `OpenLogDecisionIntent` now sets `supportedModes` to `.foreground(.immediate)` on iOS 26 and later, as the Open Decision intents already do. It keeps `openAppWhenRun` for iOS 18.6–25. Users see no change. Checked on a run-owned iPhone 18 Pro simulator, iOS 27.2 (Mac mini, Xcode 27.2): the app and widget extension build, the App Intents metadata in both bundles lists the mode, and a tap on the Control Center control with the app not running opens the Log tab. Not checked: a device.
-
 ## Shipped
+
+### 2.2.1 — maintenance (build 18)
+
+Release pass 2026-12-05: version 2.2.1, build 18 in the `Offshoots` and `OffshootsWidgets` targets. Full suite before the archive: 335 tests passed (run-owned iPhone simulator, iOS 27.2). Archived Release on the Mac mini (macOS 27.3, Xcode 27.2 27B52) with the same `xcodebuild` steps as `scripts/archive-upload.sh` (the script needs a clean tree, and the release docs were uncommitted); app and widget are both 2.2.1 (18), team 2R5TZD4XAH, signature verifies. Uploaded at 20:00 ET with `manageAppVersionAndBuildNumber` off: upload succeeded, and ASC showed build 18 Valid at 20:02 ET. What's New saved in ASC 2.2.1 en-US and read back; Promotional Text, Description and Keywords already matched.
+
+- **Control Center "Log a Decision" declares its iOS 26 run mode** (on `main` at `37a92c5`). `OpenLogDecisionIntent` now sets `supportedModes` to `.foreground(.immediate)` on iOS 26 and later, as the Open Decision intents already do. It keeps `openAppWhenRun` for iOS 18.6–25. Users see no change. Checked on a run-owned iPhone 18 Pro simulator, iOS 27.2 (Mac mini, Xcode 27.2): the app and widget extension build, the App Intents metadata in both bundles lists the mode, and a tap on the Control Center control with the app not running opens the Log tab. Not checked: a device.
 
 ### 2.2.0 (builds 16 and 17 uploaded 2026-11-22, both Valid)
 

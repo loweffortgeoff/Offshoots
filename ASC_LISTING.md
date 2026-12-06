@@ -1,6 +1,6 @@
-# App Store Connect — Current Listing (v2.2.0)
+# App Store Connect — Current Listing (v2.2.1)
 
-Listing for 2.2.0. Bundle ID `com.geoffrey.silva.Offshoots`. App ID 6757363128. Primary locale en-US. Copy saved and verified in ASC on 2026-11-25 (Promotional Text, What's New, Description); Keywords already matched.
+Listing for 2.2.1. Bundle ID `com.geoffrey.silva.Offshoots`. App ID 6757363128. Primary locale en-US. 2.2.1 changes only What's New; Subtitle, Promotional Text, Description and Keywords carry over from 2.2.0.
 
 ## Subtitle (30 characters max)
 Decision Journal & Predictions — 30 characters
@@ -12,17 +12,7 @@ Now on your Home Screen, Lock Screen and in Siri. Predict how a decision will tu
 
 ## What's New
 
-Offshoots now reaches you outside the app.
-
-• Home Screen widgets show the decisions ready to review, with a link to log a new one.
-• Lock Screen widgets show what is due. A Control Center button opens Log in one tap.
-• Ask Siri or use Shortcuts to log a decision, record an outcome or revisit, and see what is ready to review.
-• Spotlight finds your decisions by title and opens the one you tap.
-
-Notes, reflections and Hindsight answers stay in the app.
-
-Improved:
-• The decision Details header is slimmer, so more of the decision fits on screen.
+A small maintenance update. The Control Center "Log a Decision" button is ready for upcoming iOS changes. Everything else works as before.
 
 ## Description
 Offshoots — Decide. Predict. Learn.
@@ -123,6 +113,8 @@ Two clusters: decision journals (log and review) and prediction trackers (foreca
 ## Screenshots
 2026-10-17: Geoff approved exactly Duo `Offshoots_Duo_03_Revisit.png`, `Offshoots_Duo_04_Revisits.png`, and iPhone `Offshoots_02_Log.png` from Release build 10. Promoted to `App Store Version/` and uploaded to ASC 2.0.0 en-US; all three are Complete with matching checksums/dimensions and original positions. Prior files are archived in `Sunset/2026-10-17-rc10-replaced/`. Other screenshots are preserved, including an existing duplicate Duo Accuracy entry in ASC.
 
+2026-12-05 (ASC read): this 2026-10-17 set is still live. 2.0.0, 2.1.0, 2.2.0 and the 2.2.1 draft each hold the same 7 iPhone (`APP_IPHONE_67`) and 7 Duo (`APP_IPHONE_DUO`) screenshots, and all 14 checksums match the files in `App Store Version/`. Neither 2.1.0 nor 2.2.0 refreshed them. The duplicate Duo Accuracy entry is gone: each Duo set has 7 entries.
+
 Final iPhone marketing PNGs are 1290 × 2796; Duo PNGs are 2007 × 2853. `scripts/screenshots.sh` supplies raw captures (default Pro Max: 1320 × 2868; this refresh used iPhone 18 Pro: 1206 × 2622). The first capture pass is in `~/Documents/Dev Workstation/App Images/ASC Screenshots/Offshoots/Captures/2026-09-26/`.
 
 ## Notes
@@ -147,4 +139,6 @@ Final iPhone marketing PNGs are 1290 × 2796; Duo PNGs are 2007 × 2853. `script
 
 - 2026-10-29: Saved and read back Promotional Text, What’s New and Description in ASC 2.1.0 en-US; Keywords already matched. Generated Reflection remains outside this release.
 
-- 2026-11-25 (2.2.0 release pass, copy only): Saved and read back Promotional Text, What's New and Description in ASC 2.2.0 en-US; Keywords already matched. Copy covers widgets, Lock Screen and Control Center, Siri, Shortcuts and Spotlight, and the slim Details header. "We Also Make" is left out because only build 17 has it. No archive or upload in this pass; the attached build was not read.
+- 2026-11-25 (2.2.0 release pass, copy only): Saved and read back Promotional Text, What's New and Description in ASC 2.2.0 en-US; Keywords already matched. Copy covers widgets, Lock Screen and Control Center, Siri, Shortcuts and Spotlight, and the slim Details header. "We Also Make" is left out because only build 17 has it. No archive or upload in this pass; the attached build was not read. Update 2026-12-05: the ASC read on 2026-11-27 shows build 17 attached, so 2.2.0 shipped with build 17 and (inferred) with We Also Make.
+
+- 2026-12-05 (2.2.1 release pass): What's New rewritten for the maintenance update. The 2.2.1 draft in ASC started with 2.2.0's copy. Saved What's New in ASC 2.2.1 en-US and read it back; Promotional Text, Description and Keywords already matched. Build 18 uploaded the same day.
