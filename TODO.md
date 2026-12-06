@@ -6,9 +6,9 @@
 
 ### 2.2.1 — maintenance (planned 2026-12-05)
 
-Maintenance only (Geoff, 2026-12-05). 2.2.0 is live and nothing is in review. The version number is proposed. Users see no change: the Control Center "Log a Decision" button keeps working after Apple removes the old open-app setting. The Duo note-loss item stays in Backlog. Done when Geoff confirms 2.2.1 is live.
+Maintenance only (Geoff, 2026-12-05). 2.2.0 is live and nothing is in review. The version number is proposed. Users see no change: the Control Center "Log a Decision" button keeps working after Apple removes the old open-app setting. The Duo note-loss item stays in Backlog. Done when Geoff confirms 2.2.1 is live. (Update 2026-12-06: live on the App Store, per Geoff.)
 
-- [ ] **2.2.1 goes live.** Done when Geoff confirms 2.2.1 is live.
+- [x] **2.2.1 goes live.** Done when Geoff confirms 2.2.1 is live. (Update 2026-12-06: live on the App Store, per Geoff.) — 2026-12-06
 
 ### 2.2.0 release
 

@@ -1,6 +1,6 @@
 # Release Notes — v2.2.1
 
-**Status:** Release pass 2026-12-05: build 18 uploaded to App Store Connect and processed (Valid). A maintenance update; users see no change.
+**Status:** Release pass 2026-12-05: build 18 uploaded to App Store Connect and processed (Valid). A maintenance update; users see no change. (Update 2026-12-06: live on the App Store, per Geoff.)
 
 ## IMPROVED
 
