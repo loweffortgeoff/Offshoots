@@ -504,3 +504,9 @@ Newest last. Format: `## YYYY-MM-DD (title)`, then **Decision** / **Why** / **Al
 **Decision:** Set `ITSAppUsesNonExemptEncryption` to NO in `Offshoots/Info.plist` (`81efbdb`, first in build 16).
 **Why:** The app uses no CryptoKit, CommonCrypto, Security framework or networking, and the same answer was given by hand on builds 11 and 15. Declaring it in the plist stops App Store Connect asking on every upload.
 **Alternative considered:** Keep answering the export compliance question by hand on each upload. Revisit this key if the app ever adds networking, sync or its own encryption.
+
+## 2026-12-10 (Sunset Offshoots and remove from the App Store)
+**Decision:** Sunset Offshoots permanently. Apple Search Ads are paused and the app is removed from sale on the App Store (`2.2.1` is the final release). No further updates or maintenance are planned; the repository stays as a reference archive.
+**Why:** Across its second run (relaunch 2026-10-22 through 2026-12-10), four releases (`2.0.0`–`2.2.1`), social promotion and multiple App Store Search Ads runs produced 12 downloads (13 total since Jan 2026, 1 in December) and 0 Hindsight IAP purchases ($0 proceeds). Exiting at 0 paying customers avoids long-term support obligations and removes dashboard and maintenance drag, while existing local-only installs keep working offline.
+**Alternative considered:** Leaving `2.2.1` live on the App Store with no further updates. Rejected because it stays on the App Store Connect dashboard and even a single $5.99 Hindsight purchase would create an ongoing maintenance obligation.
+**Follow-up:** Remove Offshoots from "We Also Make" in `Task(ed)`, `Tucked`, `Weather in Words`, `EveryPaw` and `AisleWise` on their next updates, and remove it from `loweffortapps.app`.

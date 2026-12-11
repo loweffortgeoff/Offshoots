@@ -1,6 +1,17 @@
 # TODO
 
-## Next
+## Sunset — 2026-12-10
+
+**Project status:** Sunset permanently on 2026-12-10 (`2.2.1`, build 18, was the final App Store release). See DECISIONS 2026-12-10. No further work is planned in this repository; remaining backlog and watch-list items are closed.
+
+- [x] **Pause Apple Search Ads and remove Offshoots from the App Store.** Completed by Geoff — 2026-12-10
+- [x] **Log final sunset decision and close repository TODO.** Recorded in `DECISIONS.md` and `TODO.md` — 2026-12-10
+- [ ] **External follow-ups (tracked in other repos):**
+  - Remove Offshoots from Settings → "We Also Make" in `Task(ed)`, `Tucked`, and `Weather in Words` (current active cycles), plus `EveryPaw` and `AisleWise` on their next updates.
+  - Remove Offshoots from `loweffortapps.app` and update active cycle/testing notes.
+  - Archive the GitHub repository once the final docs commit is pushed.
+
+## Next (closed)
 
 **Release context (reconciled 2026-12-03):** 2.1.0 Hindsight is live (confirmed 2026-11-02). 2.2.0 is live on the App Store (confirmed by Geoff 2026-11-25); build 17 was attached (ASC read 2026-11-27); build 16 was not. It was Prepare for Submission at the 2026-11-23 read. ASC read 2026-11-23 shows builds 15, 16 and 17 Valid. Build 16 (widgets, Lock Screen and Control Center, Shortcuts/Siri/Spotlight, slim Details header, encryption declaration) came from `scripts/archive-upload.sh`. Build 17 is inferred to be the Xcode Organizer archive of `8e5cdc1` (We Also Make), which Xcode renumbered from 16 to 17 at upload; see CHANGELOG. Remaining Duo checks stay in Backlog.
 
@@ -28,7 +39,7 @@ Maintenance only (Geoff, 2026-12-05). 2.2.0 is live and nothing is in review. Th
 
 ## Backlog — remaining audit sections (see `docs/2026-09-23-audit-bugfixes-and-core-loop.md`)
 - [x] **iPhone Duo: report "buttons down" to Apple.** Closed, buttons down: Settings and the Home Screen draw upside down, Offshoots draws sideways. Not our code (findings: `docs/superpowers/archive/2026-10-07-iphone-duo-findings.md`). Filed by Geoff as **FB25750993** on 2026-11-27 (area: Xcode; app Apple ID 6757363128), from the draft in `docs/2026-11-27-feedback-duo-buttons-down.md`. The hardware re-check is on the Watch List. — 2026-11-27
-- [ ] **iPhone Duo: a half-typed note is lost when the Duo rotates.** In two-pane Decisions, rotate the Duo to portrait while a Mark Outcome or Edit sheet is open: the decision stays selected, but the sheet closes and its text is gone. This is accepted for now (see DECISIONS 2026-10-07, "Rotating the Duo rebuilds the Decisions detail"). Fix it only if it bothers you in daily use.
+- [x] ~~**iPhone Duo: a half-typed note is lost when the Duo rotates.** In two-pane Decisions, rotate the Duo to portrait while a Mark Outcome or Edit sheet is open: the decision stays selected, but the sheet closes and its text is gone. This is accepted for now (see DECISIONS 2026-10-07, "Rotating the Duo rebuilds the Decisions detail"). Fix it only if it bothers you in daily use.~~ Closed (project sunset) — 2026-12-10
 - [x] **iPhone Duo wide panes: checks done** (merged wide-pane work, 2026-10-16). Geoff checked Insights, Decisions, Dashboard and Log partly open. Checked by Geoff 2026-10-16: marking the outcome of the default Dashboard decision without tapping its row keeps the pane on it (the review fix `d643da6`). Checked 2026-11-27 on a run-owned iPhone Duo simulator (iOS 27.1, Mac mini, Xcode 27.2, `main` at `de1bbb4`), partly open at 110° in landscape: (2) Insights with no decisions shows its empty state in the left pane; (3) a long-press on a Decisions row lifts the full preview and the Edit/Delete menu, not clipped at the pane edge; (4) at accessibility-extra-extra-extra-large, Dashboard, Log, Decisions and Insights wrap and stack inside their panes, with nothing clipped or across the fold. (5) Checked by Geoff 2026-11-27 on the MacBook: `Xcode.app` is Xcode 27.2 (27B52), and the Debug simulator build of Offshoots succeeded. Accepted, not fixed: a Clean Up Note suggestion or Look Back result on the Log screen, and a Patterns result on Insights, clear when the Duo changes between one pane and two. — 2026-11-27
 - [x] **iPhone Duo portrait panes: checks done** (merged portrait-pane work, 2026-10-16). Geoff checked all four tabs partly open in portrait, and a half-typed Log entry through a rotation to landscape and back. Checked 2026-11-27 on a run-owned iPhone Duo simulator (iOS 27.1, Mac mini, Xcode 27.2, `main` at `de1bbb4`), partly open at 110° in portrait: (1) Insights with no decisions shows its empty state in the top pane, with plain background below; the Hindsight card's lower half sits under the fold at rest and the top pane scrolls to show it; (2) Insights rotated to partly open landscape (two panes) and back comes back the same; (3) at accessibility-extra-extra-extra-large, Dashboard, Log, Decisions and Insights stack inside their panes and scroll, with nothing clipped. (4) On an iPhone 18 Pro simulator (iOS 27.2; iOS 27.0 is gone from both Macs), Dashboard, Log, Decisions and Insights show the normal single-column phone layout with no panes; checked by eye, not as a pixel diff against a pre-fold build. Accepted, not fixed: opening the hinge to partly open portrait rebuilds the four screens (see DECISIONS 2026-10-16). — 2026-11-27
 
