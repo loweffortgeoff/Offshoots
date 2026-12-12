@@ -6,10 +6,10 @@
 
 - [x] **Pause Apple Search Ads and remove Offshoots from the App Store.** Completed by Geoff — 2026-12-10
 - [x] **Log final sunset decision and close repository TODO.** Recorded in `DECISIONS.md` and `TODO.md` — 2026-12-10
+- [x] **Archive the GitHub repository after final docs commit.** Kept public as a read-only reference archive — 2026-12-11
 - [ ] **External follow-ups (tracked in other repos):**
   - Remove Offshoots from Settings → "We Also Make" in `Task(ed)`, `Tucked`, and `Weather in Words` (current active cycles), plus `EveryPaw` and `AisleWise` on their next updates.
   - Remove Offshoots from `loweffortapps.app` and update active cycle/testing notes.
-  - Archive the GitHub repository once the final docs commit is pushed.
 
 ## Next (closed)
 

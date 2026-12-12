@@ -1,5 +1,7 @@
 # Offshoots
 
+> **Archived / Sunset (2026-12-10):** Offshoots has been permanently sunset and removed from sale on the App Store (`2.2.1`, build 18, was the final release). No further updates or maintenance are planned; this repository is kept as a read-only reference archive. See [DECISIONS.md](DECISIONS.md) for context.
+
 A personal decision tracking and reflection app for iOS — log decisions, predict outcomes, and learn from the results.
 
 ![Platform](https://img.shields.io/badge/platform-iOS%2018.6+-blue)

@@ -2,7 +2,9 @@
 
 Release scope and development history. A prepared RC entry below does not establish public availability.
 
-## In Progress
+## Sunset — 2026-12-10
+
+Offshoots was permanently sunset and removed from sale on the App Store (`2.2.1`, build 18, was the final release; see `DECISIONS.md`). Repository archived as a read-only reference on 2026-12-11.
 
 ## Shipped
 
